@@ -1,0 +1,286 @@
+point_id,mahalle,imar_durumu,imar_grup,m2,fiyat_tl,unit_tl_m2,tapu_durumu,latitude,longitude,koord_kaynak
+P001,Tahtalı,Tarla,tarim,930,3750000,4032.26,Hisseli Tapu,40.181562,28.881563,ilan_haritasi
+P002,Hasanağa,Tarla,tarim,1012,6250000,6175.89,Hisseli Tapu,40.201507,28.785592,ilan_haritasi
+P003,Kuruçeşme,Tarla,tarim,3275,3750000,1145.04,Müstakil Tapulu,40.124059,28.815553,ilan_haritasi
+P004,Tahtalı,Bağ & Bahçe,tarim,1826,9000000,4928.81,Müstakil Tapulu,40.178723,28.880069,ilan_haritasi
+P005,Başköy,Depo & Antrepo,sanayi,6017,130000000,21605.45,Müstakil Tapulu,40.213437,28.787529,ilan_haritasi
+P006,Tahtalı,Bağ & Bahçe,tarim,146,1175000,8047.95,Hisseli Tapu,40.175265,28.870502,ilan_haritasi
+P007,Demirci,Villa,konut,738,19750000,26761.52,Müstakil Tapulu,40.176343,28.941808,ilan_haritasi
+P008,Gökçe,Tarla,tarim,2000,4000000,2000.0,Müstakil Tapulu,40.259158,28.796775,ilan_haritasi
+P009,Başköy,Konut,konut,920,10200000,11086.96,Hisseli Tapu,40.210624,28.754331,ilan_haritasi
+P010,Dağyenice,Tarla,tarim,250,1320000,5280.0,Kooperatif Hisseli Tapu,40.129686,28.933418,ilan_haritasi
+P011,Korubaşı,Tarla,tarim,3572,4425000,1238.8,Hisseli Tapu,40.104915,28.748669,ilan_haritasi
+P012,İnegazi,Bağ & Bahçe,tarim,177,835000,4717.51,Müstakil Tapulu,40.129477,28.866167,ilan_haritasi
+P013,Çatalağıl,Tarla,tarim,225,660000,2933.33,Hisseli Tapu,40.226668,28.693382,ilan_haritasi
+P014,Makşempınarı,Bağ & Bahçe,tarim,600,1400000,2333.33,Müstakil Tapulu,40.129543,28.750968,ilan_haritasi
+P015,Akçalar,Tarla,tarim,13620,35000000,2569.75,Hisseli Tapu,40.167687,28.748672,ilan_haritasi
+P016,Dağyenice,Tarla,tarim,11127,25000000,2246.79,Müstakil Tapulu,40.144988,28.937587,ilan_haritasi
+P017,Yaylacık,Bağ & Bahçe,tarim,663,3725000,5618.4,Hisseli Tapu,40.186195,28.890622,ilan_haritasi
+P018,Kayapa,Bağ & Bahçe,tarim,324,1510000,4660.49,Hisseli Tapu,40.176279,28.838935,ilan_haritasi
+P019,Fadıllı,Bağ & Bahçe,tarim,827,2000000,2418.38,Müstakil Tapulu,40.144735,28.711523,ilan_haritasi
+P020,Tahtalı,Bağ & Bahçe,tarim,275,1925000,7000.0,Hisseli Tapu,40.19641,28.87756,ilan_haritasi
+P021,Yaylacık,Tarla,tarim,8732,250000000,28630.33,Müstakil Tapulu,40.213301,28.898204,ilan_haritasi
+P022,Karacaoba,Tarla,tarim,200,1125000,5625.0,Hisseli Tapu,40.209413,28.720006,ilan_haritasi
+P023,Badırga,Konut,konut,1009,3500000,3468.78,Müstakil Tapulu,40.256787,28.693601,ilan_haritasi
+P024,Yolçatı,Tarla,tarim,120,1900000,15833.33,Hisseli Tapu,40.256666,28.886643,ilan_haritasi
+P025,Gümüştepe,Bağ & Bahçe,tarim,5216,38000000,7285.28,Müstakil Tapulu,40.172999,28.954681,ilan_haritasi
+P026,Üçevler,Konut,konut,142,5950000,41901.41,Müstakil Tapulu,40.195037,28.94494,ilan_haritasi
+P027,Kayapa,Villa,konut,571,14500000,25394.05,Müstakil Tapulu,40.174502,28.842898,ilan_haritasi
+P028,Yolçatı,Tarla + Bağ,tarim,651,3500000,5376.34,Müstakil Tapulu,40.26709,28.881161,ilan_haritasi
+P029,İrfaniye,Tarla,tarim,3600,13500000,3750.0,Müstakil Tapulu,40.25052,28.823873,ilan_haritasi
+P030,İrfaniye,Tarla,tarim,4050,8505000,2100.0,Müstakil Tapulu,40.259916,28.80242,ilan_haritasi
+P031,Özlüce,Konut,konut,765,37000000,48366.01,Müstakil Tapulu,40.23583,28.910543,ilan_haritasi
+P032,Gümüştepe,Tarla,tarim,580,2850000,4913.79,Müstakil Tapulu,40.167601,28.97205,ilan_haritasi
+P033,Badırga,Bağ & Bahçe,tarim,154,665000,4318.18,Müstakil Tapulu,40.26426,28.696517,ilan_haritasi
+P034,Tahtalı,Tarla,tarim,1703,5400000,3170.87,Hisseli Tapu,40.17264,28.865574,ilan_haritasi
+P035,Korubaşı,Tarla,tarim,527,1900000,3605.31,Müstakil Tapulu,40.103204,28.767967,ilan_haritasi
+P036,Ürünlü,Tarla,tarim,423,3750000,8865.25,Hisseli Tapu,40.204838,28.871959,ilan_haritasi
+P037,Tahtalı,Tarla,tarim,396,2550000,6439.39,Müstakil Tapulu,40.180843,28.870862,ilan_haritasi
+P038,Kurtuluş,Ticari + Konut,ticari,1267,14990000,11831.1,Hisseli Tapu,40.207064,28.846142,ilan_haritasi
+P039,Çaylı,Tarla,tarim,6000,5900000,983.33,Müstakil Tapulu,40.287883,28.740661,ilan_haritasi
+P040,İrfaniye,Villa,konut,581,8650000,14888.12,Müstakil Tapulu,40.235846,28.8163,ilan_haritasi
+P041,İrfaniye,Villa,konut,463,6650000,14362.85,Müstakil Tapulu,40.236103,28.815706,ilan_haritasi
+P042,Kadriye,Tarla,tarim,1276,1100000,862.07,Müstakil Tapulu,40.093569,28.905395,ilan_haritasi
+P043,Kadriye,Tarla,tarim,3946,3100000,785.61,Müstakil Tapulu,40.076712,28.895614,ilan_haritasi
+P044,Başköy,Sanayi,sanayi,1000,26000000,26000.0,Müstakil Tapulu,40.209674,28.789668,ilan_haritasi
+P045,Ürünlü,Tarla,tarim,2153,14000000,6502.55,Müstakil Tapulu,40.211265,28.884101,ilan_haritasi
+P046,Tahtalı,Bağ & Bahçe,tarim,495,5500000,11111.11,Müstakil Tapulu,40.182334,28.868423,ilan_haritasi
+P047,Kurtuluş,Tarla,tarim,237,1980000,8354.43,Hisseli Tapu,40.213055,28.865192,ilan_haritasi
+P048,Makşempınarı,Tarla,tarim,463,2950000,6371.49,Hisseli Tapu,40.127758,28.770055,ilan_haritasi
+P049,Özlüce,Tarla,tarim,2230,7700000,3452.91,Müstakil Tapulu,40.234372,28.886735,ilan_haritasi
+P050,Üçpınar,Tarla,tarim,4250,4500000,1058.82,Hisseli Tapu,40.104218,28.842035,ilan_haritasi
+P051,Görükle,Tarla,tarim,1541,5000000,3244.65,Hisseli Tapu,40.254379,28.837115,ilan_haritasi
+P052,Güngören,Bağ & Bahçe,tarim,639,2150000,3364.63,Müstakil Tapulu,40.11455,28.794669,ilan_haritasi
+P053,Tahtalı,Bağ & Bahçe,tarim,1587,4000000,2520.48,Müstakil Tapulu,40.182334,28.878723,ilan_haritasi
+P054,Badırga,Tarla,tarim,2375,4250000,1789.47,Müstakil Tapulu,40.269048,28.713023,ilan_haritasi
+P055,Gümüştepe,Konut,konut,160,5900000,36875.0,Müstakil Tapulu,40.175826,28.96913,ilan_haritasi
+P056,İrfaniye,Tarla,tarim,152,900000,5921.05,Müstakil Tapulu,40.250182,28.824014,ilan_haritasi
+P057,Makşempınarı,Tarla,tarim,1297,1950000,1503.47,Hisseli Tapu,40.127043,28.780534,ilan_haritasi
+P058,Korubaşı,Tarla,tarim,329,1150000,3495.44,Hisseli Tapu,40.101745,28.756077,ilan_haritasi
+P059,Güngören,Arazi,tarim,260,750000,2884.62,Hisseli Tapu,40.1033,28.799371,ilan_haritasi
+P060,Korubaşı,Bağ & Bahçe,tarim,885,1500000,1694.92,Hisseli Tapu,40.107048,28.778971,ilan_haritasi
+P061,Hasanağa,Tarla,tarim,7500,4100000,546.67,Müstakil Tapulu,40.157366,28.76557,ilan_haritasi
+P062,Güngören,Tarla + Bağ,tarim,214,750000,3504.67,Hisseli Tapu,40.108264,28.806365,ilan_haritasi
+P063,Fadıllı,Bağ & Bahçe,tarim,588,1900000,3231.29,Müstakil Tapulu,40.150102,28.699007,ilan_haritasi
+P064,Görükle,Tarla,tarim,121,1550000,12809.92,Hisseli Tapu,40.258502,28.840788,ilan_haritasi
+P065,Yolçatı,Toplu Konut,konut,105,1650000,15714.29,Hisseli Tapu,40.258669,28.87713,ilan_haritasi
+P066,30 Ağustos Zafer,Tarla,tarim,859,4800000,5587.89,Hisseli Tapu,40.188424,28.845676,ilan_haritasi
+P067,Akçalar,Bağ & Bahçe,tarim,3120,9500000,3044.87,Müstakil Tapulu,40.17348,28.733345,ilan_haritasi
+P068,Yolçatı,Tarla,tarim,800,8500000,10625.0,Müstakil Tapulu,40.261902,28.884667,ilan_haritasi
+P069,Görükle,Bağ & Bahçe,tarim,135,540000,4000.0,Hisseli Tapu,40.257382,28.843467,ilan_haritasi
+P070,Yaylacık,Villa,konut,577,13350000,23136.92,Müstakil Tapulu,40.167308,28.903238,ilan_haritasi
+P071,Yolçatı,Bağ & Bahçe,tarim,225,1050000,4666.67,Hisseli Tapu,40.2742,28.866899,ilan_haritasi
+P072,Konaklı,Tarla,tarim,1776,3900000,2195.95,Müstakil Tapulu,40.250773,28.746645,ilan_haritasi
+P073,Tahtalı,Tarla,tarim,555,1925000,3468.47,Hisseli Tapu,40.173705,28.872878,ilan_haritasi
+P074,Yaylacık,Tarla,tarim,925,7350000,7945.95,Hisseli Tapu,40.199945,28.890345,ilan_haritasi
+P075,Yolçatı,Tarla,tarim,730,6250000,8561.64,Hisseli Tapu,40.25713,28.887016,ilan_haritasi
+P076,Hasanağa,Tarla,tarim,775,3550000,4580.65,Hisseli Tapu,40.193891,28.798378,ilan_haritasi
+P077,Hasanağa,Tarla,tarim,275,1550000,5636.36,Hisseli Tapu,40.190277,28.798607,ilan_haritasi
+P078,İrfaniye,Tarla,tarim,590,3390000,5745.76,Müstakil Tapulu,40.235537,28.821305,ilan_haritasi
+P079,İnegazi,Tarla,tarim,730,2750000,3767.12,Müstakil Tapulu,40.129826,28.866415,ilan_haritasi
+P080,Fadıllı,Tarla,tarim,605,920000,1520.66,Hisseli Tapu,40.150764,28.690731,ilan_haritasi
+P081,Yaylacık,Tarla,tarim,636,3750000,5896.23,Müstakil Tapulu,40.167623,28.895066,ilan_haritasi
+P082,Yaylacık,Konut,konut,518,9800000,18918.92,Müstakil Tapulu,40.170832,28.904875,ilan_haritasi
+P083,Dumlupınar,Tarla,tarim,496,3650000,7358.87,Hisseli Tapu,40.228948,28.82834,ilan_haritasi
+P084,Başköy,Tarla,tarim,4360,23750000,5447.25,Hisseli Tapu,40.22337,28.749343,ilan_haritasi
+P085,Hasanağa,Villa,konut,1454,20000000,13755.16,Müstakil Tapulu,40.170944,28.805092,ilan_haritasi
+P086,Hasanağa,Villa,konut,585,9000000,15384.62,Müstakil Tapulu,40.170736,28.805974,ilan_haritasi
+P087,Hasanağa,Tarla,tarim,4350,10000000,2298.85,Müstakil Tapulu,40.161868,28.798766,ilan_haritasi
+P088,19 Mayıs,Bağ & Bahçe,tarim,864,9800000,11342.59,Müstakil Tapulu,40.235637,28.900659,ilan_haritasi
+P089,Ürünlü,Bağ & Bahçe,tarim,191,1475000,7722.51,Hisseli Tapu,40.199533,28.870244,ilan_haritasi
+P090,Tahtalı,Bağ & Bahçe,tarim,278,1750000,6294.96,Hisseli Tapu,40.187056,28.874258,ilan_haritasi
+P091,Tahtalı,Bağ & Bahçe,tarim,4479,15000000,3348.96,Müstakil Tapulu,40.187844,28.875288,ilan_haritasi
+P092,Kayapa,Tarla,tarim,100,780000,7800.0,Hisseli Tapu,40.167042,28.8255,ilan_haritasi
+P093,Konaklı,Tarla + Bağ,tarim,1200,1950000,1625.0,Müstakil Tapulu,40.264293,28.75705,ilan_haritasi
+P094,Gümüştepe,Ticari + Konut,ticari,796,49000000,61557.79,Müstakil Tapulu,40.180453,28.97368,ilan_haritasi
+P095,Güngören,Bağ & Bahçe,tarim,505,1575000,3118.81,Müstakil Tapulu,40.115411,28.791928,ilan_haritasi
+P096,Büyükbalıklı,Villa,konut,400,7850000,19625.0,Müstakil Tapulu,40.24953,28.773364,ilan_haritasi
+P097,Dağyenice,Tarla,tarim,6145,44000000,7160.29,Müstakil Tapulu,40.131225,28.930974,ilan_haritasi
+P098,Atlas,Tarla,tarim,7886,17000000,2155.72,Müstakil Tapulu,40.117524,28.923202,ilan_haritasi
+P099,Atlas,Tarla,tarim,1510,5000000,3311.26,Müstakil Tapulu,40.116945,28.922377,ilan_haritasi
+P100,Güngören,Bağ & Bahçe,tarim,4510,2699000,598.45,Müstakil Tapulu,40.09669,28.785055,ilan_haritasi
+P101,Güngören,Bağ & Bahçe,tarim,880,2250000,2556.82,Müstakil Tapulu,40.110013,28.790121,ilan_haritasi
+P102,Güngören,Tarla,tarim,208,385000,1850.96,Hisseli Tapu,40.112099,28.811454,ilan_haritasi
+P103,Güngören,Tarla,tarim,437,975000,2231.12,Hisseli Tapu,40.110706,28.790644,ilan_haritasi
+P104,Dağyenice,Arazi,tarim,2449,4500000,1837.48,Hisseli Tapu,40.143106,28.954161,ilan_haritasi
+P105,Kayapa,Ticari,ticari,2580,75000000,29069.77,Müstakil Tapulu,40.182387,28.818564,ilan_haritasi
+P106,Kurtuluş,Tarla,tarim,454,3100000,6828.19,Hisseli Tapu,40.211967,28.859634,ilan_haritasi
+P107,Gökçe,Tarla,tarim,810,2700000,3333.33,Müstakil Tapulu,40.252336,28.794935,ilan_haritasi
+P108,Gümüştepe,Bağ & Bahçe,tarim,6400,41750000,6523.44,Müstakil Tapulu,40.176965,28.962979,ilan_haritasi
+P109,Görükle,Tarla,tarim,385,3750000,9740.26,Müstakil Tapulu,40.238405,28.84945,ilan_haritasi
+P110,İrfaniye,Tarla,tarim,2775,6700000,2414.41,Hisseli Tapu,40.237387,28.817783,ilan_haritasi
+P111,Dağyenice,Tarla,tarim,8128,24000000,2952.76,Müstakil Tapulu,40.148746,28.95568,ilan_haritasi
+P112,30 Ağustos Zafer,Konut,konut,7195,210000000,29186.94,Müstakil Tapulu,40.186329,28.829866,ilan_haritasi
+P113,Tahtalı,Tarla,tarim,919,5250000,5712.73,Müstakil Tapulu,40.173818,28.870718,ilan_haritasi
+P114,Dumlupınar,Tarla,tarim,200,2275000,11375.0,Hisseli Tapu,40.229273,28.822941,ilan_haritasi
+P115,Dağyenice,Tarla,tarim,17348,52000000,2997.46,Müstakil Tapulu,40.146463,28.954636,ilan_haritasi
+P116,Badırga,Tarla,tarim,900,2250000,2500.0,Müstakil Tapulu,40.266909,28.695304,ilan_haritasi
+P117,Unçukuru,Tarla,tarim,1919,10750000,5601.88,Müstakil Tapulu,40.116556,28.723404,ilan_haritasi
+P118,Büyükbalıklı,Villa,konut,914,12450000,13621.44,Hisseli Tapu,40.256129,28.776054,ilan_haritasi
+P119,Korubaşı,Arazi,tarim,2278,5400000,2370.5,Müstakil Tapulu,40.100424,28.766537,ilan_haritasi
+P120,Kadriye,Tarla,tarim,11763,6500000,552.58,Müstakil Tapulu,40.091074,28.915924,ilan_haritasi
+P121,Güngören,Arazi,tarim,3922,11000000,2804.69,Müstakil Tapulu,40.105938,28.800565,ilan_haritasi
+P122,Görükle,Bağ & Bahçe,tarim,416,4650000,11177.88,Müstakil Tapulu,40.239136,28.842657,ilan_haritasi
+P123,Atlas,Tarla,tarim,3778,9500000,2514.56,Müstakil Tapulu,40.124757,28.882125,ilan_haritasi
+P124,Yaylacık,Tarla,tarim,2081,15000000,7208.07,Müstakil Tapulu,40.206502,28.888134,ilan_haritasi
+P125,Hasanağa,Arazi,tarim,19604,99000000,5049.99,Müstakil Tapulu,40.166301,28.775126,ilan_haritasi
+P126,Hasanağa,Villa,konut,1145,15500000,13537.12,Müstakil Tapulu,40.16873,28.798925,ilan_haritasi
+P127,Tahtalı,Bağ & Bahçe,tarim,1394,6700000,4806.31,Müstakil Tapulu,40.171607,28.873622,ilan_haritasi
+P128,Tahtalı,Konut,konut,100,1200000,12000.0,Hisseli Tapu,40.174834,28.877997,ilan_haritasi
+P129,Korubaşı,Tarla,tarim,25588,27000000,1055.18,Müstakil Tapulu,40.103579,28.778576,ilan_haritasi
+P130,Atlas,Tarla,tarim,700,2300000,3285.71,Hisseli Tapu,40.123613,28.903219,ilan_haritasi
+P131,Badırga,Tarla,tarim,17150,80000000,4664.72,Müstakil Tapulu,40.259153,28.671236,ilan_haritasi
+P132,Görükle,Tarla,tarim,1100,3950000,3590.91,Hisseli Tapu,40.245715,28.847461,ilan_haritasi
+P133,Fadıllı,Tarla,tarim,3650,6300000,1726.03,Müstakil Tapulu,40.140093,28.693692,ilan_haritasi
+P134,Hasanağa,Tarla,tarim,1160,2475000,2133.62,Hisseli Tapu,40.151427,28.773866,ilan_haritasi
+P135,Tahtalı,Tarla + Bağ,tarim,275,1495000,5436.36,Hisseli Tapu,40.196254,28.881244,ilan_haritasi
+P136,Kayapa,Tarla,tarim,3050,12500000,4098.36,Müstakil Tapulu,40.170866,28.818852,ilan_haritasi
+P137,Atlas,Tarla,tarim,9276,12500000,1347.56,Müstakil Tapulu,40.127798,28.901719,ilan_haritasi
+P138,İnegazi,Arazi,tarim,521,2390000,4587.33,Hisseli Tapu,40.159382,28.860311,ilan_haritasi
+P139,Başköy,Sanayi,sanayi,3820,110000000,28795.81,Müstakil Tapulu,40.247838,28.77731,ilan_haritasi
+P140,Yolçatı,Konut,konut,122,2625000,21516.39,Hisseli Tapu,40.256485,28.872842,ilan_haritasi
+P141,Görükle,Tarla,tarim,1618,9870000,6100.12,Hisseli Tapu,40.23821,28.84634,ilan_haritasi
+P142,Tahtalı,Tarla,tarim,558,1850000,3315.41,Hisseli Tapu,40.161767,28.871696,ilan_haritasi
+P143,Tahtalı,Tarla,tarim,750,2100000,2800.0,Hisseli Tapu,40.163489,28.874801,ilan_haritasi
+P144,Ürünlü,Villa,konut,150,2150000,14333.33,Hisseli Tapu,40.204604,28.878588,ilan_haritasi
+P145,Kızılcıklı,Tarla,tarim,7308,33600000,4597.7,Müstakil Tapulu,40.18544,28.801819,ilan_haritasi
+P146,Kayapa,Tarla,tarim,1165,2475000,2124.46,Hisseli Tapu,40.166243,28.830607,ilan_haritasi
+P147,Çalı,Villa,konut,356,7250000,20365.17,Müstakil Tapulu,40.167507,28.913149,ilan_haritasi
+P148,Konaklı,Tarla,tarim,6500,15600000,2400.0,Müstakil Tapulu,40.238194,28.751289,ilan_haritasi
+P149,Atlas,Tarla,tarim,500,2490000,4980.0,Hisseli Tapu,40.126191,28.875798,ilan_haritasi
+P150,Tahtalı,Bağ & Bahçe,tarim,2007,15000000,7473.84,Müstakil Tapulu,40.181028,28.870477,ilan_haritasi
+P151,Çatalağıl,Tarla,tarim,150,399000,2660.0,Kooperatif Hisseli Tapu,40.23301,28.707779,ilan_haritasi
+P152,Dağyenice,Tarla,tarim,4614,20700000,4486.35,Hisseli Tapu,40.149877,28.952583,ilan_haritasi
+P153,İrfaniye,Tarla,tarim,326,2700000,8282.21,Müstakil Tapulu,40.233963,28.820762,ilan_haritasi
+P154,Gümüştepe,Villa,konut,1725,51500000,29855.07,Müstakil Tapulu,40.187945,28.966407,ilan_haritasi
+P155,Yolçatı,Tarla,tarim,1663,7790000,4684.31,Müstakil Tapulu,40.265516,28.871701,ilan_haritasi
+P156,Konaklı,Tarla,tarim,5150,7000000,1359.22,Hisseli Tapu,40.254782,28.746783,ilan_haritasi
+P157,Özlüce,Konut,konut,507,15200000,29980.28,Müstakil Tapulu,40.233572,28.911151,ilan_haritasi
+P158,Hasanağa,Konut,konut,303,6400000,21122.11,Müstakil Tapulu,40.168981,28.792249,ilan_haritasi
+P159,Ayvaköy,Tarla,tarim,2111,3550000,1681.67,Müstakil Tapulu,40.116162,28.6798,ilan_haritasi
+P160,Ayvaköy,Tarla,tarim,2080,3500000,1682.69,Müstakil Tapulu,40.116287,28.68014,ilan_haritasi
+P161,Tahtalı,Tarla,tarim,7890,24000000,3041.83,Müstakil Tapulu,40.187238,28.881903,ilan_haritasi
+P162,Akçalar,Arazi,tarim,558,2050000,3673.84,Hisseli Tapu,40.167592,28.758556,ilan_haritasi
+P163,Çalı,Tarla + Bağ,tarim,860,4550000,5290.7,Hisseli Tapu,40.162715,28.92931,ilan_haritasi
+P164,Akçalar,Konut,konut,6611,82500000,12479.2,Hisseli Tapu,40.171888,28.750022,ilan_haritasi
+P165,Tahtalı,Bağ & Bahçe,tarim,2600,10500000,4038.46,Müstakil Tapulu,40.169221,28.867015,ilan_haritasi
+P166,Tahtalı,Bağ & Bahçe,tarim,134,1025000,7649.25,Hisseli Tapu,40.183129,28.876314,ilan_haritasi
+P167,Makşempınarı,Arazi,tarim,9616,25000000,2599.83,Müstakil Tapulu,40.120626,28.742101,ilan_haritasi
+P168,Yaylacık,Bağ & Bahçe,tarim,617,2200000,3565.64,Hisseli Tapu,40.186482,28.892173,ilan_haritasi
+P169,Tahtalı,Bağ & Bahçe,tarim,328,1365000,4161.59,Hisseli Tapu,40.17342,28.864986,ilan_haritasi
+P170,Güngören,Tarla,tarim,788,1650000,2093.91,Hisseli Tapu,40.102993,28.805772,ilan_haritasi
+P171,Akçalar,Tarla,tarim,337,775000,2299.7,Müstakil Tapulu,40.152844,28.753163,ilan_haritasi
+P172,Doğanköy,Tarla,tarim,124,1350000,10887.1,Hisseli Tapu,40.254809,28.916339,ilan_haritasi
+P173,Alaaddinbey,Tarla,tarim,6645,66000000,9932.28,Müstakil Tapulu,40.192191,28.925957,ilan_haritasi
+P174,Çatalağıl,Tarla,tarim,150,455000,3033.33,Kooperatif Hisseli Tapu,40.234827,28.704798,ilan_haritasi
+P175,Badırga,Arazi,tarim,11950,32500000,2719.67,Müstakil Tapulu,40.262511,28.674787,ilan_haritasi
+P176,Büyükbalıklı,Bağ & Bahçe,tarim,6750,6000000,888.89,Müstakil Tapulu,40.256592,28.784971,ilan_haritasi
+P177,İrfaniye,Tarla,tarim,6300,11750000,1865.08,Müstakil Tapulu,40.255964,28.805446,ilan_haritasi
+P178,Yolçatı,Tarla,tarim,2725,7250000,2660.55,Müstakil Tapulu,40.27167,28.861137,ilan_haritasi
+P179,Tahtalı,Bağ & Bahçe,tarim,300,2375000,7916.67,Hisseli Tapu,40.169537,28.870809,ilan_haritasi
+P180,Akçalar,Bağ & Bahçe,tarim,12000,18000000,1500.0,Hisseli Tapu,40.174824,28.746294,ilan_haritasi
+P181,İrfaniye,Ticari,ticari,6789,138500000,20400.65,Müstakil Tapulu,40.228377,28.800123,ilan_haritasi
+P182,Yolçatı,Tarla,tarim,1374,2985000,2172.49,Müstakil Tapulu,40.276946,28.885042,ilan_haritasi
+P183,Unçukuru,Bağ & Bahçe,tarim,2000,8250000,4125.0,Müstakil Tapulu,40.1237,28.721287,ilan_haritasi
+P184,Yaylacık,Bağ & Bahçe,tarim,213,1750000,8215.96,Hisseli Tapu,40.17884,28.902849,ilan_haritasi
+P185,Tahtalı,Arazi,tarim,1813,4300000,2371.76,Müstakil Tapulu,40.181042,28.87632,ilan_haritasi
+P186,Kayapa,Villa,konut,758,16850000,22229.55,Müstakil Tapulu,40.174552,28.851544,ilan_haritasi
+P187,Tahtalı,Bağ & Bahçe,tarim,3164,13450000,4250.95,Müstakil Tapulu,40.17945,28.879066,ilan_haritasi
+P188,Tahtalı,Bağ & Bahçe,tarim,2528,10250000,4054.59,Müstakil Tapulu,40.183387,28.875288,ilan_haritasi
+P189,Tahtalı,Bağ & Bahçe,tarim,3019,9250000,3063.93,Müstakil Tapulu,40.182862,28.872886,ilan_haritasi
+P190,Tahtalı,Bağ & Bahçe,tarim,268,2050000,7649.25,Hisseli Tapu,40.179977,28.875975,ilan_haritasi
+P191,İrfaniye,Villa,konut,1500,25000000,16666.67,Müstakil Tapulu,40.236091,28.813984,ilan_haritasi
+P192,Yaylacık,Tarla,tarim,277,2250000,8122.74,Hisseli Tapu,40.207723,28.891991,ilan_haritasi
+P193,Gökçe,Tarla,tarim,447,2575000,5760.63,Müstakil Tapulu,40.249809,28.797804,ilan_haritasi
+P194,Badırga,Konut,konut,950,3200000,3368.42,Müstakil Tapulu,40.265102,28.706017,ilan_haritasi
+P195,Yolçatı,Tarla,tarim,960,2950000,3072.92,Hisseli Tapu,40.276289,28.868358,ilan_haritasi
+P196,İrfaniye,Ticari,ticari,2149,65000000,30246.63,Müstakil Tapulu,40.227604,28.787454,ilan_haritasi
+P197,İrfaniye,Tarla,tarim,1900,8750000,4605.26,Müstakil Tapulu,40.251381,28.816638,ilan_haritasi
+P198,Karacaoba,Tarla,tarim,6900,18250000,2644.93,Müstakil Tapulu,40.227907,28.732419,ilan_haritasi
+P199,19 Mayıs,Villa,konut,500,23200000,46400.0,Müstakil Tapulu,40.222694,28.896183,ilan_haritasi
+P200,Dağyenice,Tarla,tarim,2287,11900000,5203.32,Hisseli Tapu,40.160163,28.956092,ilan_haritasi
+P201,Atlas,Tarla,tarim,21621,28100000,1299.66,Müstakil Tapulu,40.120999,28.878059,ilan_haritasi
+P202,Konaklı,Tarla,tarim,2900,5000000,1724.14,Müstakil Tapulu,40.253685,28.740728,ilan_haritasi
+P203,Demirci,Ticari,ticari,753,25000000,33200.53,Müstakil Tapulu,40.177969,28.934644,ilan_haritasi
+P204,Çatalağıl,Tarla,tarim,5700,6500000,1140.35,Müstakil Tapulu,40.209559,28.708803,ilan_haritasi
+P205,Tahtalı,Konut,konut,153,2650000,17320.26,Müstakil Tapulu,40.174458,28.877914,ilan_haritasi
+P206,Esentepe,Ticari,ticari,267,16200000,60674.16,Müstakil Tapulu,40.219364,28.995971,ilan_haritasi
+P207,30 Ağustos Zafer,Konut,konut,1917,54250000,28299.43,Müstakil Tapulu,40.199658,28.829469,ilan_haritasi
+P208,Kurtuluş,Tarla,tarim,390,2100000,5384.62,Hisseli Tapu,40.21601,28.865659,ilan_haritasi
+P209,Tahtalı,Tarla,tarim,4399,8440000,1918.62,Müstakil Tapulu,40.167313,28.865477,ilan_haritasi
+P210,Tahtalı,Bağ & Bahçe,tarim,100,775000,7750.0,Hisseli Tapu,40.179456,28.8722,ilan_haritasi
+P211,Tahtalı,Bağ & Bahçe,tarim,3800,8750000,2302.63,Müstakil Tapulu,40.184437,28.876662,ilan_haritasi
+P212,Yolçatı,Tarla,tarim,145,1350000,9310.34,Hisseli Tapu,40.271215,28.876074,ilan_haritasi
+P213,Ürünlü,Bağ & Bahçe,tarim,1250,4980000,3984.0,Hisseli Tapu,40.200688,28.880208,ilan_haritasi
+P214,Unçukuru,Konut,konut,625,4990000,7984.0,Müstakil Tapulu,40.117011,28.728138,ilan_haritasi
+P215,Görükle,Tarla,tarim,161,1300000,8074.53,Hisseli Tapu,40.239526,28.841759,ilan_haritasi
+P216,Yolçatı,Bağ & Bahçe,tarim,2583,15490000,5996.9,Müstakil Tapulu,40.266141,28.87838,ilan_haritasi
+P217,Tahtalı,Tarla,tarim,2350,15500000,6595.74,Müstakil Tapulu,40.175685,28.874071,ilan_haritasi
+P218,Büyükbalıklı,Tarla,tarim,4700,21050000,4478.72,Müstakil Tapulu,40.242186,28.77285,ilan_haritasi
+P219,Kayapa,Konut,konut,693,14000000,20202.02,Müstakil Tapulu,40.176368,28.849269,ilan_haritasi
+P220,Doğanköy,Tarla + Bağ,tarim,1120,12000000,10714.29,Müstakil Tapulu,40.267966,28.920538,ilan_haritasi
+P221,Doğanköy,Tarla,tarim,2517,24500000,9733.81,Müstakil Tapulu,40.268125,28.919221,ilan_haritasi
+P222,Akçalar,Tarla,tarim,1512,4600000,3042.33,Hisseli Tapu,40.168377,28.761952,ilan_haritasi
+P223,Kayapa,Sanayi,sanayi,2209,63000000,28519.69,Müstakil Tapulu,40.182228,28.818886,ilan_haritasi
+P224,Gölyazı,Tarla,tarim,348,875000,2514.37,Müstakil Tapulu,40.185657,28.685078,ilan_haritasi
+P225,Yaylacık,Tarla,tarim,998,3600000,3607.21,Hisseli Tapu,40.211235,28.897551,ilan_haritasi
+P226,Unçukuru,Tarla,tarim,600,1800000,3000.0,Hisseli Tapu,40.096783,28.718908,ilan_haritasi
+P227,Hasanağa,Bağ & Bahçe,tarim,550,3650000,6636.36,Müstakil Tapulu,40.164684,28.792836,ilan_haritasi
+P228,Çatalağıl,Tarla,tarim,7900,19750000,2500.0,Müstakil Tapulu,40.21389,28.685387,ilan_haritasi
+P229,Gökçe,Tarla,tarim,862,3750000,4350.35,Hisseli Tapu,40.248209,28.792786,ilan_haritasi
+P230,Gökçe,Tarla,tarim,1125,4600000,4088.89,Hisseli Tapu,40.24759,28.801179,ilan_haritasi
+P231,Badırga,Arazi,tarim,1800,6000000,3333.33,Müstakil Tapulu,40.265382,28.698582,ilan_haritasi
+P232,Çalı,Villa,konut,591,13500000,22842.64,Müstakil Tapulu,40.166254,28.917325,ilan_haritasi
+P233,Yolçatı,Tarla,tarim,910,6000000,6593.41,Hisseli Tapu,40.265798,28.86782,ilan_haritasi
+P234,Gökçe,Tarla,tarim,1534,11750000,7659.71,Müstakil Tapulu,40.239785,28.79601,ilan_haritasi
+P235,Ürünlü,Tarla,tarim,223,1200000,5381.17,Hisseli Tapu,40.211451,28.866409,ilan_haritasi
+P236,Esentepe,Ticari + Konut,ticari,541,48400000,89463.96,Müstakil Tapulu,40.228942,28.984805,ilan_haritasi
+P237,Yaylacık,Tarla,tarim,723,5990000,8284.92,Hisseli Tapu,40.178184,28.901943,ilan_haritasi
+P238,Karacaoba,Tarla,tarim,1566,1950000,1245.21,Müstakil Tapulu,40.197084,28.716875,ilan_haritasi
+P239,Ayvaköy,Bağ & Bahçe,tarim,320,1230000,3843.75,Müstakil Tapulu,40.126396,28.701245,ilan_haritasi
+P240,Atlas,Villa,konut,401,7000000,17456.36,Müstakil Tapulu,40.122413,28.880732,ilan_haritasi
+P241,Hasanağa,Bağ & Bahçe,tarim,595,3600000,6050.42,Müstakil Tapulu,40.177146,28.793948,ilan_haritasi
+P242,Yaylacık,Tarla,tarim,323,2375000,7352.94,Hisseli Tapu,40.173112,28.907087,ilan_haritasi
+P243,Güngören,Tarla,tarim,805,1075000,1335.4,Hisseli Tapu,40.092047,28.814353,ilan_haritasi
+P244,Yaylacık,Tarla,tarim,196,1355000,6913.27,Hisseli Tapu,40.185812,28.891481,ilan_haritasi
+P245,Yaylacık,Tarla,tarim,323,2750000,8513.93,Hisseli Tapu,40.190662,28.892067,ilan_haritasi
+P246,Unçukuru,Tarla,tarim,4400,12500000,2840.91,Müstakil Tapulu,40.118361,28.733548,ilan_haritasi
+P247,Unçukuru,Tarla,tarim,8000,10500000,1312.5,Müstakil Tapulu,40.124255,28.720512,ilan_haritasi
+P248,Minareliçavuş,Ticari + Konut,ticari,237,8100000,34177.22,Müstakil Tapulu,40.24655,28.940211,ilan_haritasi
+P249,Hasanağa,Tarla,tarim,685,2850000,4160.58,Hisseli Tapu,40.157051,28.782843,ilan_haritasi
+P250,Akçalar,Bağ & Bahçe,tarim,840,3159000,3760.71,Müstakil Tapulu,40.172471,28.732825,ilan_haritasi
+P251,Kayapa,Villa,konut,5297,132425000,25000.0,Müstakil Tapulu,40.172414,28.8465,ilan_haritasi
+P252,Kayapa,Villa,konut,1528,38200000,25000.0,Müstakil Tapulu,40.171592,28.847817,ilan_haritasi
+P253,Alaaddinbey,Arazi,tarim,1000,9500000,9500.0,Hisseli Tapu,40.204987,28.935014,ilan_haritasi
+P254,Özlüce,Tarla,tarim,4780,41000000,8577.41,Müstakil Tapulu,40.235556,28.891963,ilan_haritasi
+P255,Ürünlü,Tarla,tarim,865,2750000,3179.19,Hisseli Tapu,40.191198,28.866179,ilan_haritasi
+P256,Dağyenice,Tarla,tarim,250,1600000,6400.0,Kooperatif Hisseli Tapu,40.130408,28.930624,ilan_haritasi
+P257,Hasanağa,Tarla,tarim,136,885000,6507.35,Hisseli Tapu,40.158858,28.783701,ilan_haritasi
+P258,İrfaniye,Tarla,tarim,54750,330000000,6027.4,Müstakil Tapulu,40.257922,28.808328,ilan_haritasi
+P259,Başköy,Tarla,tarim,14450,65000000,4498.27,Müstakil Tapulu,40.19495,28.744911,ilan_haritasi
+P260,Ürünlü,Villa,konut,365,7250000,19863.01,Müstakil Tapulu,40.201158,28.874594,ilan_haritasi
+P261,Başköy,Tarla,tarim,18875,55000000,2913.91,Müstakil Tapulu,40.21808,28.751255,ilan_haritasi
+P262,Gümüştepe,Tarla + Bağ,tarim,2000,17200000,8600.0,Hisseli Tapu,40.181928,28.962286,ilan_haritasi
+P263,Üçevler,Konut,konut,107,5250000,49065.42,Müstakil Tapulu,40.195126,28.945673,ilan_haritasi
+P264,Kayapa,Villa,konut,500,13000000,26000.0,Müstakil Tapulu,40.171846,28.849968,ilan_haritasi
+P265,İnegazi,Bağ & Bahçe,tarim,3480,5550000,1594.83,Müstakil Tapulu,40.133108,28.87795,ilan_haritasi
+P266,Ürünlü,Arazi,tarim,136,719000,5286.76,Hisseli Tapu,40.20777,28.868343,ilan_haritasi
+P267,Ayvaköy,Tarla,tarim,2800,3550000,1267.86,Müstakil Tapulu,40.11611,28.678987,ilan_haritasi
+P268,Yolçatı,Tarla + Bağ,tarim,392,3550000,9056.12,Hisseli Tapu,40.251016,28.878087,ilan_haritasi
+P269,Kayapa,Villa,konut,1007,26500000,26315.79,Hisseli Tapu,40.171422,28.83007,ilan_haritasi
+P270,Karacaoba,Tarla,tarim,5000,8900000,1780.0,Müstakil Tapulu,40.228929,28.727427,ilan_haritasi
+P271,Hasanağa,Tarla,tarim,702,1850000,2635.33,Hisseli Tapu,40.150001,28.767673,ilan_haritasi
+P272,Yaylacık,Tarla,tarim,224,2050000,9151.79,Hisseli Tapu,40.179637,28.897301,ilan_haritasi
+P273,Güngören,Tarla,tarim,3223,2250000,698.11,Müstakil Tapulu,40.086405,28.813607,ilan_haritasi
+P274,Yaylacık,Tarla,tarim,487,2875000,5903.49,Hisseli Tapu,40.179689,28.897331,ilan_haritasi
+P275,Unçukuru,Tarla,tarim,1500,4600000,3066.67,Müstakil Tapulu,40.106896,28.727103,ilan_haritasi
+P276,Tahtalı,Tarla,tarim,4878,19850000,4069.29,Müstakil Tapulu,40.191754,28.875624,ilan_haritasi
+P277,Demirci,Tarla,tarim,2836,16900000,5959.1,Hisseli Tapu,40.172645,28.946152,ilan_haritasi
+P278,Atlas,Tarla,tarim,2000,9750000,4875.0,Hisseli Tapu,40.126634,28.876216,ilan_haritasi
+P279,İnegazi,Tarla,tarim,4016,6000000,1494.02,Müstakil Tapulu,40.130086,28.846128,ilan_haritasi
+P280,Tahtalı,Tarla,tarim,2026,7250000,3578.48,Müstakil Tapulu,40.181028,28.870477,yaklasik_komsu_parsel
+P281,Karacaoba,Tarla + Bağ,tarim,317,850000,2681.39,Hisseli Tapu,40.227907,28.732419,yaklasik_komsu_parsel
+P282,Tahtalı,Bağ & Bahçe,tarim,1580,6150000,3892.41,Müstakil Tapulu,40.191754,28.875624,yaklasik_komsu_parsel
+P283,Akçalar,Tarla,tarim,3390,8150000,2404.13,Müstakil Tapulu,40.167592,28.758556,yaklasik_komsu_parsel
+P284,Yaylacık,Tarla,tarim,804,5300000,6592.04,Müstakil Tapulu,40.186482,28.892173,yaklasik_komsu_parsel
+P285,Tahtalı,Tarla,tarim,201,1475000,7338.31,Hisseli Tapu,40.165405,28.870311,ilan_haritasi
