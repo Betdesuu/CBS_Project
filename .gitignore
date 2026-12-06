@@ -1,0 +1,16 @@
+# --- KİŞİSEL/ÖZEL: ham ilanlar (URL ve ilan no içerir) yayımlanmaz ---
+ilanlar.csv
+ilanlar_bolum1.*
+data/ilanlar_ham.csv
+data/ilanlar_tum.csv
+data/ilanlar_temiz.csv
+data/eslestirme_ozel.csv
+# --- büyük ara dosyalar (GEE/OSM betikleriyle yeniden üretilebilir; Zenodo'da arşivlenir)
+data/gee/
+data/osm/
+data/layers/features_stack.tif
+outputs/*_log.txt
+__pycache__/
+*.pyc
+.DS_Store
+data/temizlik_kararlari_ozel.csv

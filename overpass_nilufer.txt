@@ -1,0 +1,27 @@
+/* overpass-turbo.eu -> soldaki kutuya yapıştır -> Çalıştır (Run)
+   -> Dışa Aktar (Export) -> "GeoJSON" -> indir -> bana yükle
+   (Uyarı çıkarsa "yine de devam et" de; veri biraz büyük.) */
+[out:json][timeout:180];
+(
+  // Eğitim
+  nwr["amenity"~"^(school|kindergarten|university|college)$"](40.06,28.64,40.45,29.03);
+  // Sağlık
+  nwr["amenity"~"^(hospital|clinic)$"](40.06,28.64,40.45,29.03);
+  // Alışveriş
+  nwr["shop"~"^(mall|supermarket)$"](40.06,28.64,40.45,29.03);
+  // Ulaşım
+  node["highway"="bus_stop"](40.06,28.64,40.45,29.03);
+  nwr["railway"~"^(station|tram_stop|halt)$"](40.06,28.64,40.45,29.03);
+  // Ana yollar
+  way["highway"~"^(motorway|trunk|primary|secondary)$"](40.06,28.64,40.45,29.03);
+  // Sanayi
+  way["landuse"="industrial"](40.06,28.64,40.45,29.03);
+  // Su
+  way["waterway"="river"](40.06,28.64,40.45,29.03);
+  nwr["natural"="water"](40.06,28.64,40.45,29.03);
+  // Park / yeşil alan
+  nwr["leisure"="park"](40.06,28.64,40.45,29.03);
+  // İlçe ve mahalle sınırları (haritalar için)
+  relation["boundary"="administrative"]["admin_level"~"^(6|8)$"](40.06,28.64,40.45,29.03);
+);
+out geom;
