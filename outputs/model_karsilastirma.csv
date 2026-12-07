@@ -1,0 +1,9 @@
+model,cv,R2_log,RMSE_log,R2_TL,RMSE_TL_m2,MAPE_%
+Ridge (temel),mekansal_blok,0.778,0.4484,0.6051,6830.1248,38.1716
+RandomForest,mekansal_blok,0.7829,0.4434,0.7526,5406.0976,37.2912
+XGBoost,mekansal_blok,0.8117,0.413,0.7506,5427.6265,33.8874
+LightGBM,mekansal_blok,0.8049,0.4204,0.7642,5277.6016,34.6431
+Ridge (temel),rastgele,0.7692,0.4572,0.7055,5898.3817,38.2443
+RandomForest,rastgele,0.784,0.4423,0.765,5268.7134,36.8538
+XGBoost,rastgele,0.8012,0.4243,0.7567,5361.2376,34.4391
+LightGBM,rastgele,0.7826,0.4437,0.7693,5220.7123,36.3457
