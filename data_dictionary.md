@@ -45,7 +45,7 @@ Koordinat sistemleri: noktalar EPSG:4326 (WGS84); tüm rasterlar ve mesafeler **
 | `imar_konut`, `imar_ticari`, `imar_sanayi` | imar grubu kukla değişkenleri (referans: tarım) |
 | `emsal_num` | İlandaki emsal/KAKS; boşsa tarımda 0.05, diğerlerinde grubun medyanı |
 
-### 3.2 Uzaktan algılama – Google Earth Engine (16)
+### 3.2 Uzaktan algılama – Google Earth Engine (15)
 | Özellik | Kaynak (GEE kimliği) | Tarih | Doğal çözünürlük | Açıklama |
 |---|---|---|---|---|
 | `ndvi` | Sentinel-2 L2A `COPERNICUS/S2_SR_HARMONIZED` | 2026-06-02 – 2026-09-25, 48 görüntü medyanı, bulut <%20 + SCL maskesi | 10 m | (B8−B4)/(B8+B4) bitki örtüsü |

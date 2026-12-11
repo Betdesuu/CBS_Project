@@ -1,0 +1,27 @@
+{
+  "title": "Nilüfer Arsa Değerleme Sistemi: CBS ve makine öğrenmesi tabanlı arsa değerleme (Bursa, Nilüfer)",
+  "upload_type": "software",
+  "description": "BSM419 dönem projesi (Karabük Üniversitesi). 285 temizlenmiş arsa ilanı, 36 özellik (Sentinel-2, VIIRS, Copernicus DEM, ESA WorldCover, GHSL, OpenStreetMap), Moran's I/LISA, mekânsal blok çapraz doğrulamalı XGBoost/RF/LightGBM, SHAP, 30 m fiyat yüzeyi ve Streamlit web CBS uygulaması.",
+  "creators": [
+    {
+      "name": "Doğan, Seyyide Nur",
+      "affiliation": "Karabük Üniversitesi"
+    },
+    {
+      "name": "Tütüncü, Betül",
+      "affiliation": "Karabük Üniversitesi"
+    }
+  ],
+  "keywords": [
+    "land valuation",
+    "GIS",
+    "machine learning",
+    "spatial cross-validation",
+    "SHAP",
+    "Google Earth Engine",
+    "Bursa",
+    "Nilüfer"
+  ],
+  "license": "MIT",
+  "language": "tur"
+}
