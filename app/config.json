@@ -1,0 +1,10 @@
+{
+  "proje": "Nilüfer Arsa Değerleme Sistemi",
+  "ders": "BSM419 – Karar Destek için CBS ve Makine Öğrenmesi, Karabük Üniversitesi",
+  "danisman": "Dr. Öğr. Üyesi Sohaib K M Abujayyab",
+  "ekip": [
+    "Seyyide Nur DOĞAN – 2210205020",
+    "Betül TÜTÜNCÜ – 2310205016"
+  ],
+  "sorumluluk_reddi": "Bu uygulama bir ders projesidir. Tahminler, Aralık 2026'da sahibinden.com'dan elle toplanan ilan (istenen) fiyatlarına ve açık uydu/OSM verilerine dayanan istatistiksel tahminlerdir; resmî ekspertiz, SPK lisanslı değerleme veya yatırım tavsiyesi değildir. İlan fiyatları gerçekleşen satış fiyatlarından farklı olabilir. İmar durumu, tapu kısıtları ve parselin fiziksel özellikleri mutlaka resmî kurumlardan doğrulanmalıdır."
+}

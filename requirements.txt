@@ -1,0 +1,18 @@
+# Uygulama (Streamlit Community Cloud bu dosyayı kullanır) – Python 3.13
+streamlit==1.68.0
+streamlit-folium==0.28.1
+folium==1.0.0
+pandas==3.0.5
+numpy==2.5.3
+geopandas==1.2.1
+shapely==2.2.0
+rasterio==1.5.2
+pyproj==3.8.0
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib==1.6.0
+shap==0.54.1
+plotly==7.2.0
+matplotlib==3.11.2
+pillow==13.0.0.post1

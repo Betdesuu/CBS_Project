@@ -1,0 +1,70 @@
+{
+ "aktif": "v1",
+ "versiyonlar": [
+  {
+   "versiyon": "v1",
+   "tarih": "2026-12-06",
+   "model": "XGBoost",
+   "parametreler": {
+    "subsample": 0.8,
+    "reg_lambda": 10,
+    "n_estimators": 300,
+    "min_child_weight": 5,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.5
+   },
+   "ozellikler": [
+    "log_m2",
+    "hisseli",
+    "kooperatif",
+    "sahibinden",
+    "imar_konut",
+    "imar_ticari",
+    "imar_sanayi",
+    "emsal_num",
+    "dist_okul",
+    "dist_universite",
+    "dist_hastane",
+    "dist_market",
+    "dist_avm",
+    "dist_durak",
+    "dist_rayli",
+    "dist_otoyol",
+    "dist_anayol",
+    "dist_sanayi",
+    "dist_su",
+    "dist_park",
+    "dist_merkez",
+    "ndvi",
+    "ndbi",
+    "mndwi",
+    "nightlight",
+    "elevation",
+    "slope",
+    "built_2020",
+    "built_change",
+    "ndvi_500m",
+    "built_500m",
+    "nightlight_500m",
+    "lc_yapi",
+    "lc_tarim",
+    "lc_agac",
+    "yapi_orani_500m"
+   ],
+   "n_egitim": 285,
+   "blok_m": 3000,
+   "cv_mekansal": {
+    "cv": "mekansal_blok",
+    "R2_log": 0.8117,
+    "RMSE_log": 0.413,
+    "R2_TL": 0.7506,
+    "RMSE_TL_m2": 5427.6265,
+    "MAPE_%": 33.8874
+   },
+   "resid_q10": -0.4503429457242896,
+   "resid_q90": 0.44667446803691097,
+   "smearing": 1.0869283755606227
+  }
+ ]
+}
