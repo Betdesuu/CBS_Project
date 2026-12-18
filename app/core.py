@@ -245,6 +245,20 @@ def aktif_yap(v):
     json.dump(reg, open(MODELS / "registry.json", "w"), indent=1, ensure_ascii=False)
 
 
+@st.cache_resource
+def _leaflet_data_urls():
+    import base64, re
+    d = ROOT / "static"
+    js = "data:text/javascript;base64," + base64.b64encode((d / "leaflet.js").read_bytes()).decode()
+    css = (d / "leaflet.css").read_text(encoding="utf-8")
+    def img(m):  # CSS içindeki images/*.png yollarını da gömer
+        f = d / m.group(1)
+        return ("url(data:image/png;base64," + base64.b64encode(f.read_bytes()).decode() + ")"
+                if f.exists() else m.group(0))
+    css = re.sub(r"url\((images/[^)]+\.png)\)", img, css)
+    return js, "data:text/css;base64," + base64.b64encode(css.encode()).decode()
+
+
 # ---------------------------------------------------------------- harita
 @st.cache_data
 def _img_url(ad):
@@ -257,9 +271,11 @@ def harita(endeks=None, noktalar=None, nokta_renk="unit_tl_m2", isaret=None, yuk
            zoom=11):
     """Tamamen yerel katmanlardan folium haritası (dış karo/tile sunucusu yok)."""
     import folium
-    # Leaflet uygulamanın kendi /static klasöründen yüklenir (CDN yok)
-    folium.Map.default_js = [("leaflet", "/app/static/leaflet.js")]
-    folium.Map.default_css = [("leaflet_css", "/app/static/leaflet.css")]
+    # Leaflet, uygulamanın static klasöründeki dosyalardan data: URL olarak haritaya gömülür.
+    # Böylece ne bir CDN'e ne de sunucunun adres yoluna (Cloud'da /~/+/) bağımlı kalır.
+    js, css = _leaflet_data_urls()
+    folium.Map.default_js = [("leaflet", js)]
+    folium.Map.default_css = [("leaflet_css", css)]
     alt = geojson("s2_altlik.json")
     (s, w), (n, e) = alt["bounds"]
     m = folium.Map(location=[40.205, 28.86], zoom_start=zoom, tiles=None, min_zoom=10,
