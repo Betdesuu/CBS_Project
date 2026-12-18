@@ -71,7 +71,16 @@ def registry():
 
 @st.cache_resource
 def model_yukle(versiyon):
-    return joblib.load(MODELS / f"model_{versiyon}.joblib")
+    """Önce joblib paketi; kurulu kütüphane sürümü farklı olduğu için açılamazsa
+    XGBoost'un sürümden bağımsız JSON model dosyası + meta veriden yeniden kurulur."""
+    try:
+        return joblib.load(MODELS / f"model_{versiyon}.joblib")
+    except Exception:
+        from xgboost import XGBRegressor
+        meta = json.load(open(MODELS / f"model_{versiyon}.json", encoding="utf-8"))
+        m = XGBRegressor(random_state=42, n_jobs=1, verbosity=0, **meta["parametreler"])
+        m.load_model(MODELS / f"model_{versiyon}_xgb.json")
+        return {"model": m, "meta": meta}
 
 
 def aktif_model():
@@ -223,6 +232,8 @@ def yeniden_egit(ek_veri, not_metni=""):
             "resid_q10": float(np.quantile(resid, .1)), "resid_q90": float(np.quantile(resid, .9)),
             "smearing": float(np.mean(np.exp(resid))), "onceki": reg["aktif"]}
     joblib.dump({"model": yeni, "meta": meta}, MODELS / f"model_{v}.joblib")
+    yeni.save_model(MODELS / f"model_{v}_xgb.json")
+    json.dump(meta, open(MODELS / f"model_{v}.json", "w"), indent=1, ensure_ascii=False)
     d.to_csv(MODELS / f"egitim_verisi_{v}.csv", index=False)
     reg["versiyonlar"].append(meta)
     json.dump(reg, open(MODELS / "registry.json", "w"), indent=1, ensure_ascii=False)
