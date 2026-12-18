@@ -1,10 +1,12 @@
 # Nilüfer Arsa Değerleme Sistemi
 **Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme – Bursa / Nilüfer**
 
-BSM419 dönem projesi · Karabük Üniversitesi · Danışman: Dr. Öğr. Üyesi Sohaib K M Abujayyab
+BSM419 Coğrafi Bilgi Sistemleri dönem projesi · Karabük Üniversitesi · Danışman: Dr. Öğr. Üyesi Sohaib K M Abujayyab
 Ekip: **Seyyide Nur Doğan** (2210205020), **Betül Tütüncü** (2310205016)
 
-**DOI:** _(Zenodo yayımından sonra eklenecek)_ · **Canlı uygulama:** _(yayına alındıktan sonra eklenecek)_
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25376518.svg)](https://doi.org/10.5281/zenodo.25376518)
+
+**DOI:** [10.5281/zenodo.25376518](https://doi.org/10.5281/zenodo.25376518) · **Canlı uygulama:** https://cbsproject-nilufer-arsa.streamlit.app
 
 > ⚠️ Bu bir ders projesidir. Tahminler ilan (istenen) fiyatlarına dayanır; resmî ekspertiz veya yatırım tavsiyesi değildir.
 
@@ -65,3 +67,6 @@ Ayrıntılar: [`data_dictionary.md`](data_dictionary.md).
 
 ## Lisans
 Kod: MIT. Türetilmiş veriler: CC BY 4.0 (OSM türevleri ODbL koşullarına tabidir).
+
+## Atıf
+Doğan, S. N., & Tütüncü, B. (2026). *Nilüfer Arsa Değerleme Sistemi: CBS ve makine öğrenmesi tabanlı arsa değerleme (Bursa, Nilüfer)* (v1.0) [Yazılım]. Zenodo. https://doi.org/10.5281/zenodo.25376518
