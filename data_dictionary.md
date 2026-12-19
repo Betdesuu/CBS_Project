@@ -8,8 +8,8 @@ Koordinat sistemleri: noktalar EPSG:4326 (WGS84); tüm rasterlar ve mesafeler **
 
 | Dosya | İçerik |
 |---|---|
-| `outputs/value_points.geojson / .gpkg / .csv`, `outputs/value_points_shp/` | Modele giren 285 temiz ilan noktası (ilan no / URL **içermez**) |
-| `outputs/regression_dataset.csv` | Hedef değişken + 36 özellik, 285 satır |
+| `outputs/value_points.geojson / .gpkg / .csv`, `outputs/value_points_shp/` | Modele giren 285 temiz ilan noktası, **tüm ilan bilgileri ve 36 özellik** ile (ilan no / URL **içermez**). Shapefile alan adları 10 karakterle sınırlı olduğundan kısaltılmıştır: `value_points_shp/alan_adlari.json` |
+| `outputs/regression_dataset.csv` | Hedef (`unit_tl_m2`, `log_unit`) + 36 özellik, 285 satır; `latitude`, `longitude`, projeksiyonlu `x_utm`, `y_utm`. Ödevdeki `ilan_no` yerine anonim `point_id` kullanılır; ilan no ↔ point_id eşleşmesi özel rapor ekindedir (Ek A) |
 | `data/ilanlar_tum.csv` *(yayımlanmaz)* | 329 ilanın tamamı, `durum` ve `cikarma_sebebi` ile |
 | `outputs/grid/*.tif` | 30 m tahmin (TL/m²) ve endeks (medyan = 100) yüzeyleri |
 | `outputs/lisa_kumeleri.geojson`, `outputs/moran_sonuclari.json` | Mekânsal otokorelasyon sonuçları |
@@ -20,6 +20,7 @@ Koordinat sistemleri: noktalar EPSG:4326 (WGS84); tüm rasterlar ve mesafeler **
 | Alan | Tür | Açıklama |
 |---|---|---|
 | `point_id` | metin | Anonim nokta kimliği (P001…) |
+| `ilan_tarihi` | tarih | İlanın toplandığı / yayın tarihi (GG.AA.YYYY) |
 | `mahalle` | metin | İlandaki mahalle |
 | `imar_durumu` | kategori | İlandaki imar durumu (Tarla, Bağ & Bahçe, Arazi, Konut, Villa, Ticari …) |
 | `imar_grup` | kategori | tarim / konut / ticari / sanayi |

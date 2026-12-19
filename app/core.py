@@ -122,12 +122,15 @@ def ilan_ozellik(m2, imar, tapu, kimden, emsal=None):
             "imar_sanayi": int(g == "sanayi"), "emsal_num": e}
 
 
-def tahmin(lat, lon, m2, imar, tapu, kimden, emsal=None, bundle=None):
+def tahmin(lat, lon, m2, imar, tapu, kimden, emsal=None, bundle=None, degistir=None):
+    """degistir: senaryo için raster özelliklerinin yeni değerleri, ör. {"dist_rayli": 350}."""
     bundle = bundle or aktif_model()
     model, meta = bundle["model"], bundle["meta"]
     R, icerde = raster_ozellik([lat], [lon])
     if not icerde[0] or R.drop(columns=["x_utm", "y_utm"]).isna().any(axis=None):
         return None
+    if degistir:
+        R = R.assign(**degistir)
     X = R.assign(**ilan_ozellik(m2, imar, tapu, kimden, emsal))[meta["ozellikler"]]
     lp = float(model.predict(X)[0])
     birim = np.exp(lp) * meta["smearing"]
@@ -136,6 +139,65 @@ def tahmin(lat, lon, m2, imar, tapu, kimden, emsal=None, bundle=None):
             "endeks": birim / grid_ist()[("konut" if IMAR_GRUP[imar] != "tarim" else "tarim")][
                 "medyan_TL_m2"] * 100,
             "X": X, "model": model}
+
+
+def mesafe_m(lat1, lon1, lat2, lon2):
+    """İki nokta arası UTM-35N düzleminde metre."""
+    x1, y1 = _tf().transform(np.asarray(lon1, float), np.asarray(lat1, float))
+    x2, y2 = _tf().transform(lon2, lat2)
+    return np.hypot(np.asarray(x1) - x2, np.asarray(y1) - y2)
+
+
+@st.cache_data
+def deger_siniflari():
+    """İlan noktaları + o ilanı görmemiş modelin (mekânsal CV) tahmini + değer sınıfı."""
+    cv = pd.read_csv(DATA / "cv_tahminleri.csv")
+    vp = pd.DataFrame(value_points().drop(columns="geometry")).merge(cv, on="point_id")
+    vp["fark_%"] = (vp.gercek_TL_m2 / vp.tahmin_TL_m2_cv - 1) * 100
+    vp["deger_sinifi"] = pd.cut(vp["fark_%"], [-1e9, -100 * ADIL_BANT, 100 * ADIL_BANT, 1e9],
+                                labels=["UCUZ", "MAKUL", "PAHALI"]).astype(str)
+    return vp
+
+
+def endeks_haritasi(bundle, ad):
+    """Verilen modelle 30 m ızgarada tarım senaryosu endeksini üretir (PNG + medyan).
+    Yeniden eğitimden sonra 'güncellenmiş harita' için kullanılır."""
+    import matplotlib, rasterio.warp as rw
+    matplotlib.use("Agg")
+    from matplotlib import pyplot as plt
+    s, arr, names = stack(); m = maske() > 0
+    ok = m & np.all(np.isfinite(arr), axis=0)
+    X = pd.DataFrame(arr[:, ok].T, columns=names)
+    for k, v in ilan_ozellik(1000, "Tarla", "Müstakil Tapulu", "Emlak Ofisinden").items():
+        X[k] = v
+    meta = bundle["meta"]
+    pred = np.exp(bundle["model"].predict(X[meta["ozellikler"]])) * meta["smearing"]
+    med = float(np.median(pred))
+    idx = np.full(m.shape, np.nan, "float32"); idx[ok] = pred / med * 100
+    tr, w, h = rw.calculate_default_transform(s.crs, "EPSG:4326", s.width, s.height, *s.bounds)
+    dst = np.full((h, w), np.nan, "float32")
+    rw.reproject(idx, dst, src_transform=s.transform, src_crs=s.crs, dst_transform=tr,
+                 dst_crs="EPSG:4326", resampling=rw.Resampling.bilinear, src_nodata=np.nan,
+                 dst_nodata=np.nan)
+    norm = matplotlib.colors.LogNorm(vmin=25, vmax=400)
+    rgba = matplotlib.colormaps["RdYlGn_r"](norm(np.clip(dst, 25, 400)))
+    rgba[..., 3] = np.where(np.isfinite(dst), 0.75, 0)
+    out = MODELS / f"endeks_tarim_{ad}.png"
+    plt.imsave(out, rgba)
+    return out, med
+
+
+def geojson_tablo(raw):
+    """Yüklenen GeoJSON'u (nokta) şablon sütunlarına çevirir; koordinat geometriden gelir."""
+    import geopandas as gpd, io
+    g = gpd.read_file(io.BytesIO(raw))
+    if g.crs is not None and g.crs.to_epsg() != 4326:
+        g = g.to_crs(4326)
+    if not (g.geometry.geom_type == "Point").all():
+        raise ValueError("GeoJSON yalnızca nokta (Point) geometrisi içermeli.")
+    df = pd.DataFrame(g.drop(columns="geometry"))
+    df["latitude"], df["longitude"] = g.geometry.y.values, g.geometry.x.values
+    return df
 
 
 @st.cache_data
@@ -149,7 +211,7 @@ def adil_fiyat(istenen, tahmini):
         return "PAHALI", oran
     if oran < -ADIL_BANT:
         return "UCUZ (fırsat veya eksik bilgi)", oran
-    return "ADİL", oran
+    return "MAKUL", oran
 
 
 # ---------------------------------------------------------------- yükleme doğrulama
@@ -260,15 +322,23 @@ def _leaflet_data_urls():
 
 
 # ---------------------------------------------------------------- harita
-@st.cache_data
 def _img_url(ad):
+    """ad: data/ içindeki dosya adı ya da tam yol."""
     import base64
-    ext = "jpeg" if ad.endswith("jpg") else "png"
-    return f"data:image/{ext};base64," + base64.b64encode(open(DATA / ad, "rb").read()).decode()
+    from pathlib import Path
+    p = Path(ad) if Path(ad).is_absolute() else DATA / ad
+    return _img_url_yol(str(p), p.stat().st_mtime)
+
+
+@st.cache_data
+def _img_url_yol(yol, _mtime):
+    import base64
+    ext = "jpeg" if yol.endswith("jpg") else "png"
+    return f"data:image/{ext};base64," + base64.b64encode(open(yol, "rb").read()).decode()
 
 
 def harita(endeks=None, noktalar=None, nokta_renk="unit_tl_m2", isaret=None, yukseklik=560,
-           zoom=11):
+           zoom=11, endeks_dosya=None, ek_noktalar=None):
     """Tamamen yerel katmanlardan folium haritası (dış karo/tile sunucusu yok)."""
     import folium
     # Leaflet, uygulamanın static klasöründeki dosyalardan data: URL olarak haritaya gömülür.
@@ -285,7 +355,8 @@ def harita(endeks=None, noktalar=None, nokta_renk="unit_tl_m2", isaret=None, yuk
                                       name="Sentinel-2 (2026 yaz)", opacity=1).add_to(m)
     if endeks:
         b = grid_ist()[endeks]["bounds"]
-        folium.raster_layers.ImageOverlay(_img_url(f"endeks_{endeks}.png"), bounds=b,
+        folium.raster_layers.ImageOverlay(_img_url(str(endeks_dosya) if endeks_dosya
+                                                   else f"endeks_{endeks}.png"), bounds=b,
                                           name=f"Fiyat endeksi ({endeks})", opacity=.8).add_to(m)
     folium.GeoJson(geojson("mahalleler.geojson"), name="Mahalleler",
                    style_function=lambda f: {"color": "#ffffff", "weight": .6, "fill": False},
@@ -306,6 +377,9 @@ def harita(endeks=None, noktalar=None, nokta_renk="unit_tl_m2", isaret=None, yuk
                                 tooltip=f"{r.point_id} · {r.mahalle} · {r.imar_durumu} · "
                                         f"{r.m2:,.0f} m² · {r.unit_tl_m2:,.0f} TL/m²").add_to(fg)
         fg.add_to(m)
+    for (la, lo, renk, ad) in (ek_noktalar or []):
+        folium.CircleMarker([la, lo], radius=10, color="#ffffff", weight=3, fill=True,
+                            fill_color=renk, fill_opacity=1, tooltip=ad).add_to(m)
     if isaret:
         folium.CircleMarker(isaret, radius=9, color="#ffffff", weight=3, fill=True,
                             fill_color="#1f6feb", fill_opacity=1).add_to(m)

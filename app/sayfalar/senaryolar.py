@@ -1,10 +1,11 @@
 """Senaryo karşılaştırma ve fiyat endeksi (Nilüfer medyanı = 100)."""
-import pandas as pd, streamlit as st, plotly.express as px
+import numpy as np, pandas as pd, streamlit as st, plotly.express as px
 from streamlit_folium import st_folium
 import core as C
 
 C.sayfa_ust("🧪 Senaryolar ve Fiyat Endeksi")
-t1, t2 = st.tabs(["Fiyat endeksi haritası", "Senaryo karşılaştırma"])
+t1, t2, t3 = st.tabs(["Fiyat endeksi haritası", "Senaryo karşılaştırma",
+                       "Yeni metro istasyonu / park"])
 
 with t1:
     sen = st.radio("Referans arsa", ["tarim", "konut"], horizontal=True,
@@ -73,4 +74,49 @@ with t2:
         st.plotly_chart(px.bar(s, x="senaryo", y="toplam_TL", text_auto=".3s",
                                labels={"toplam_TL": "Tahmini toplam değer (TL)"}),
                         width="stretch")
+with t3:
+    st.markdown("Haritaya **tıklayarak** yeni bir raylı sistem istasyonu ya da park yerleştirin. "
+                "Her ilan için ilgili mesafe `min(mevcut mesafe, yeni tesise mesafe)` olarak yeniden "
+                "hesaplanır ve aktif modelle tahmin önce/sonra karşılaştırılır.")
+    TESIS = {"Raylı sistem istasyonu (metro / Bursaray)": ("dist_rayli", "#7b2cbf"),
+             "Park / yeşil alan": ("dist_park", "#2a9d8f"),
+             "AVM": ("dist_avm", "#e76f51"),
+             "Okul": ("dist_okul", "#264653")}
+    tur = st.selectbox("Eklenecek tesis", list(TESIS))
+    ozellik, renk = TESIS[tur]
+    if "tesis" not in st.session_state:
+        st.session_state.tesis = [40.2240, 28.8700]
+    l, r = st.columns([3, 2])
+    with l:
+        la, lo = st.session_state.tesis
+        o = st_folium(C.harita(ek_noktalar=[(la, lo, renk, f"Yeni: {tur}")]), height=460,
+                      use_container_width=True, key="tesis_harita", returned_objects=["last_clicked"])
+        if o and o.get("last_clicked"):
+            p_ = [round(o["last_clicked"]["lat"], 6), round(o["last_clicked"]["lng"], 6)]
+            if p_ != st.session_state.tesis:
+                st.session_state.tesis = p_; st.rerun()
+        st.caption(f"Yeni tesis: {la:.5f}, {lo:.5f}")
+    bundle = C.aktif_model(); F = bundle["meta"]["ozellikler"]; sm = bundle["meta"]["smearing"]
+    vp = C.deger_siniflari()
+    once = vp[F].copy()
+    sonra = once.copy()
+    yeni_d = C.mesafe_m(vp.latitude, vp.longitude, la, lo)
+    sonra[ozellik] = np.minimum(once[ozellik], yeni_d)
+    p0 = np.exp(bundle["model"].predict(once)) * sm
+    p1 = np.exp(bundle["model"].predict(sonra)) * sm
+    vp = vp.assign(eski_mesafe_m=once[ozellik].round(0), yeni_mesafe_m=sonra[ozellik].round(0),
+                   once_TL_m2=p0.round(0), sonra_TL_m2=p1.round(0),
+                   degisim_yuzde=((p1 / p0 - 1) * 100).round(2))
+    etk = vp[vp.yeni_mesafe_m < vp.eski_mesafe_m]
+    with r:
+        a, b = st.columns(2)
+        a.metric("Mesafesi kısalan ilan", len(etk))
+        b.metric("Ortalama değişim (etkilenen)", f"%{etk.degisim_yuzde.mean():+.1f}" if len(etk) else "–")
+        a.metric("En büyük artış", f"%{vp.degisim_yuzde.max():+.1f}")
+        b.metric("Toplam değer değişimi", C.tl(((p1 - p0) * vp.m2).sum()))
+        st.caption("Değişim, modelin bu mesafe özelliğine verdiği tepkidir; yalnızca ilgili özellik "
+                   "değişir, diğer her şey sabit tutulur.")
+    st.dataframe(etk.sort_values("degisim_yuzde", ascending=False)[
+        ["point_id", "mahalle", "imar_durumu", "eski_mesafe_m", "yeni_mesafe_m", "once_TL_m2",
+         "sonra_TL_m2", "degisim_yuzde"]].head(25), hide_index=True, width="stretch")
 C.sayfa_alt()

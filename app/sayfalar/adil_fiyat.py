@@ -3,7 +3,7 @@ import pandas as pd, streamlit as st, plotly.express as px
 import core as C
 
 C.sayfa_ust("⚖️ Adil Fiyat Kontrolü")
-st.markdown("Bir ilanın istenen fiyatı, modelin tahmininin **±%15** bandı içindeyse **ADİL**, "
+st.markdown("Bir ilanın istenen fiyatı, modelin tahmininin **±%15** bandı içindeyse **MAKUL**, "
             "üstündeyse **PAHALI**, altındaysa **UCUZ** sayılır.")
 
 t1, t2 = st.tabs(["Tek ilan kontrolü", "Veri setindeki ilanlar"])
@@ -36,14 +36,14 @@ with t2:
     cv = pd.read_csv(C.DATA / "cv_tahminleri.csv")
     vp = pd.DataFrame(C.value_points().drop(columns="geometry")).merge(cv, on="point_id")
     vp["fark_%"] = (vp.gercek_TL_m2 / vp.tahmin_TL_m2_cv - 1) * 100
-    vp["karar"] = pd.cut(vp["fark_%"], [-1e9, -15, 15, 1e9], labels=["UCUZ", "ADİL", "PAHALI"])
+    vp["karar"] = pd.cut(vp["fark_%"], [-1e9, -15, 15, 1e9], labels=["UCUZ", "MAKUL", "PAHALI"])
     k = vp.karar.value_counts()
     a, b, d = st.columns(3)
-    a.metric("ADİL", int(k.get("ADİL", 0))); b.metric("PAHALI", int(k.get("PAHALI", 0)))
+    a.metric("MAKUL", int(k.get("MAKUL", 0))); b.metric("PAHALI", int(k.get("PAHALI", 0)))
     d.metric("UCUZ", int(k.get("UCUZ", 0)))
     fig = px.scatter(vp, x="tahmin_TL_m2_cv", y="gercek_TL_m2", color="karar", log_x=True,
                      log_y=True, hover_data=["point_id", "mahalle", "imar_durumu", "m2"],
-                     color_discrete_map={"ADİL": "#2ca02c", "PAHALI": "#d62728", "UCUZ": "#1f77b4"},
+                     color_discrete_map={"MAKUL": "#2ca02c", "PAHALI": "#d62728", "UCUZ": "#1f77b4"},
                      labels={"tahmin_TL_m2_cv": "Model tahmini (TL/m²)",
                              "gercek_TL_m2": "İlan fiyatı (TL/m²)"})
     st.plotly_chart(fig, width="stretch")

@@ -1,8 +1,9 @@
 # Nilüfer Arsa Değerleme Sistemi
 **Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme – Bursa / Nilüfer**
 
-BSM419 Coğrafi Bilgi Sistemleri dönem projesi · Karabük Üniversitesi · Danışman: Dr. Öğr. Üyesi Sohaib K M Abujayyab
-Ekip: **Seyyide Nur Doğan** (2210205020), **Betül Tütüncü** (2310205016)
+**Ders:** BSM419 (CME434) Coğrafi Bilgi Sistemleri, Karabük Üniversitesi  
+**Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab**  
+**Ekip:** Seyyide Nur Doğan (2210205020), Betül Tütüncü (2310205016)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25376518.svg)](https://doi.org/10.5281/zenodo.25376518)
 
@@ -24,9 +25,9 @@ Ekip: **Seyyide Nur Doğan** (2210205020), **Betül Tütüncü** (2310205016)
 ## Uygulama özellikleri
 - Haritaya tıklayarak tahmin (%80 aralık, endeks, nokta bazında SHAP açıklaması)
 - Adil fiyat kontrolü (±%15): tek ilan + tüm ilanlar (mekânsal CV tahminleriyle)
-- Arama ve filtreleme (mahalle, imar, tapu, fiyat, alan) + CSV indirme
-- Senaryo karşılaştırma (imar / tapu / alan değişimi) ve mahalle bazında endeks
-- CSV yükleme → doğrulama → **yeniden eğitim ve sürümleme** (v1, v2 …; istenen sürüm aktif yapılabilir)
+- Arama ve filtreleme: bütçe, alan, imar, tapu ve değer sınıfı (ucuz / makul / pahalı); en uygun değerli ilanlar
+- Senaryolar: emsal / imar / tapu / alan değişimi ve **yeni metro istasyonu, park, AVM veya okul ekleme**; mahalle bazında endeks
+- CSV veya GeoJSON yükleme → doğrulama → **yeniden eğitim ve sürümleme**; güncelleme öncesi/sonrası doğruluk ve güncellenmiş endeks haritası (v1, v2 …)
 - Tüm veri, model ve haritaları indirme · sorumluluk reddi ve ekip adları her sayfada
 - **Çalışırken hiçbir dış API çağrılmaz:** altlık harita kendi Sentinel-2 görüntümüz, Leaflet kütüphanesi `app/static` içinden sunulur, tüm katmanlar `app/data` içindedir.
 
